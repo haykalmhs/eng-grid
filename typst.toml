@@ -1,0 +1,13 @@
+[package]
+name = "eng-grid"
+version = "0.1.0"
+entrypoint = "src/lib.typ"
+authors = ["Haykal <@haykalmhs>"]
+license = "Apache-2.0"
+description = "Irregular-grid layout engine for dense engineering datasheets."
+repository = "https://github.com/haykalmhs/eng-grid"
+keywords = ["engineering", "datasheet", "grid", "table", "form", "isa"]
+categories = ["layout", "components"]
+disciplines = ["engineering"]
+compiler = "0.12.0"
+exclude = ["examples/*.pdf", "examples/*.png"]

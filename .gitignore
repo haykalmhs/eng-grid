@@ -1,0 +1,10 @@
+# Compiled example outputs and preview renders
+examples/*.pdf
+examples/*.png
+*.pdf
+*.png
+
+# OS / Editor files
+.DS_Store
+Thumbs.db
+*~

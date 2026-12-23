@@ -1,0 +1,146 @@
+{
+  "meta": {
+    "project": "North Plant Expansion Phase II",
+    "unit": "Unit 400 — Gas Treating",
+    "po": "PO-2026-0418",
+    "item": "CV-04",
+    "contract": "EPC-7740-A",
+    "serial": "SN-88412-01",
+    "doc_no": "DS-400-IC-0042",
+    "spec": "SP-INST-204",
+    "tag": "FV-4021",
+    "dwg": "PID-400-012 Rev. 2",
+    "service": "Lean Amine Feed Control",
+    "rev": "0"
+  },
+  "units": {
+    "flow": "t/h",
+    "pressure": "barg",
+    "temperature": "°C"
+  },
+  "process": {
+    "fluid": "Lean Amine Solution (35% wt MDEA)",
+    "crit_press": { "value": 89.4, "unit": "bara" },
+    "flow": ["145.0", "112.5", "38.0", "0.0", "160.0"],
+    "p_in": ["24.5", "25.0", "26.2", "32.0", "35.0"],
+    "p_out": ["17.8", "19.2", "21.5", "0.0", "35.0"],
+    "temp": ["48.0", "45.0", "40.0", "55.0", "95.0"],
+    "density": ["1018", "1020", "1024", "1015", "1010"],
+    "viscosity": ["2.15", "2.30", "2.65", "1.90", "1.20"],
+    "vapor_p": ["0.12", "0.10", "0.08", "0.18", "0.85"],
+    "req_cv": ["96.4", "71.2", "24.8", "—", "110.0"],
+    "travel": ["76.2", "61.5", "31.0", "0.0", "85.0"],
+    "spl": ["74 / 71", "74 / 68", "74 / 62", "—", "< 85"],
+    "regime": ["Liquid", "Liquid", "Liquid", "Static", "Liquid"],
+    "allow_dp": ["18.0", "18.0", "18.0", "32.0", "35.0"],
+    "fp": ["0.96", "0.97", "0.99", "1.00", "0.95"]
+  },
+  "line": {
+    "in_size": "6\" Sch. 40S",
+    "out_size": "6\" Sch. 40S",
+    "insulation": "Personnel Protection (50 mm)"
+  },
+  "body": {
+    "type": "Globe, Single-Port Cage Guided",
+    "size": "4\"",
+    "ansi_class": "#300",
+    "rating": "RF",
+    "max_pt": "51.1 barg @ 38 °C / 35.0 barg @ 150 °C",
+    "mfr_model": "Generic Series 4000 (Model CG-4)",
+    "material": "ASTM A351 Gr. CF8M / NACE MR0175-2021 Sour Service (Dual Cert)",
+    "liner": "None",
+    "end_in": "ASME B16.5 #300 RF",
+    "end_out": "ASME B16.5 #300 RF",
+    "flange_finish": "125–250 AARH Serrated Spiral",
+    "end_ext": "Integral Flanged",
+    "flow_dir": "Flow-to-Open (FTO)",
+    "bonnet_type": "Standard Bolted Bonnet",
+    "lub_iso": "Not Required",
+    "lube": "N/A",
+    "packing_matl": "PTFE V-Ring / Low-Emission Graphite",
+    "packing_type": "Live-Loaded Spring Energized",
+    "emissions": "ISO 15848-1 Class BH"
+  },
+  "trim": {
+    "type": "Quick-Change Contoured Cage",
+    "size": "4\" Full",
+    "travel": { "value": 50.8, "unit": "mm" },
+    "characteristic": "Equal Percentage (Modified)",
+    "balance": "Pressure Balanced",
+    "rated_cv": "165",
+    "fl": "0.88",
+    "plug_matl": "316SS *Hardfaced Stellite #6* (Full Contour)",
+    "seat_matl": "316SS + Stellite #6 Overlay",
+    "cage_matl": "17-4PH H1075 (NACE Compliant)",
+    "stem_matl": "Nitronic 50 / XM-19",
+    "special_trim": "Single-Stage Low-Noise Drilled Cage"
+  },
+  "specials": {
+    "area_class": "Class I",
+    "group": "B, C, D",
+    "zone": "Div 1 / Z1",
+    "haz_cert": "IECEx / ATEX Ex db IIC T4 Gb (Class I, Div 1, Gr. B/C/D)"
+  },
+  "notes": [
+    "1. All wetted parts shall comply with NACE MR0175 / ISO 15156.",
+    "2. Tag plate shall be 316SS permanently wired with Tag #FV-4021.",
+    "3. Provide EN 10204 3.1 material & hydrotest certificates.",
+    "4. Paint per project offshore C5-M coating specification.",
+    "5. Flange bolting: ASTM A193 Gr. B8M / A194 Gr. 8M."
+  ],
+  "actuator": {
+    "type": "Spring & Diaphragm (Multi-Spring)",
+    "mfr_model": "Generic Pneumatic Act. PA-500",
+    "size": "Size 500",
+    "eff_area": { "value": 645, "unit": "cm²" },
+    "on_off": false,
+    "modulating": true,
+    "spring_action": "Spring-to-Close (Air-to-Open)",
+    "max_press": { "value": 4.5, "unit": "barg" },
+    "min_press": { "value": 2.8, "unit": "barg" },
+    "air_max": { "value": 7.0, "unit": "barg" },
+    "air_min": { "value": 5.5, "unit": "barg" },
+    "bench_range": "0.6–2.4 barg (9–35 psig)",
+    "orientation": "Vertical Upright",
+    "handwheel": "Side-Mounted Declutchable",
+    "fail_action": "Fail Closed (FC)",
+    "fail_set": "100% Shut-Off",
+    "stroke_time": "< 6.0 s Open / < 4.0 s Close"
+  },
+  "positioner": {
+    "signal": "4–20 mA DC + HART 7",
+    "type": "Smart Electro-Pneumatic Digital",
+    "mfr_model": "Generic SmartPos SP-700",
+    "action": "Direct (Incr. Signal -> Incr. Output)",
+    "gauges": "3x 316SS Dual-Scale",
+    "bypass": false,
+    "cam": "Linear (Firmware Characterized)",
+    "protocol": "HART 7 / Local LCD Diagnostics"
+  },
+  "switches": {
+    "type": "Inductive Proximity (NAMUR)",
+    "qty": "2 (Open & Close)",
+    "mfr_model": "Generic LimitBox LB-200",
+    "rating": "8.2 VDC NAMUR / SIL 2 Rated",
+    "points": "5% Closed / 95% Open",
+    "enclosure": "IP66 / NEMA 4X Copper-Free Alum."
+  },
+  "airset": {
+    "mfr_model": "Generic Filter-Regulator FR-316",
+    "set_press": { "value": 3.5, "unit": "barg" },
+    "filter": "5 µm Sintered 316SS",
+    "gauges": "0–6 barg (316SS)",
+    "tubing": "1/2\" OD 316SS Seamless (0.049\" wt)"
+  },
+  "tests": {
+    "hydro": "ASME B16.34 Shell @ 77.0 barg",
+    "leakage": "ANSI/FCI 70-2 Class V",
+    "nde": "100% PMI + MT/PT on Castings",
+    "certs": "EN 10204 3.1 + Calibration Sheet"
+  },
+  "revisions": [
+    { "rev": "0A", "date": "2026-10-12", "by": "H.M.", "chkd": "A.R.", "app": "K.S." },
+    { "rev": "0B", "date": "2026-11-04", "by": "H.M.", "chkd": "A.R.", "app": "K.S." },
+    { "rev": "0",  "date": "2026-12-18", "by": "H.M.", "chkd": "D.T.", "app": "K.S." }
+  ]
+}
